@@ -15,7 +15,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Discord%20Member%20Since-16%20Apr%202017-5865F2?style=flat-square&logo=discord&logoColor=white" alt="Discord member since 16 Apr 2017"/>
+  <a href="https://discord.com/users/303231129693978626"><img src="https://img.shields.io/badge/DISCORD-arshiaold-5865F2?style=for-the-badge&logo=discord&logoColor=white&labelColor=0B1020" alt="Discord: arshiaold"/></a>
 </p>
 
 <!-- Fallback card (works with the Lanyard server). Replace the StatusBanner block above with this if needed:
