@@ -1,5 +1,3 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1020,50:1F2A44,100:E8B84B&height=240&section=header&text=Arshia%20Rahnama&fontSize=56&fontColor=F8FAFC&fontAlign=50&fontAlignY=36&desc=Web%20Developer&descSize=18&descAlign=50&descAlignY=58&animation=twinkling" width="100%" alt="Arshia Rahnama - Web Developer"/>
-
 <p align="center">
   <a href="https://arshiahub.ir"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=3000&pause=1000&color=E8B84B&center=true&vCenter=true&width=520&height=40&lines=Developer;Coder+%26+Programmer;Lua+%C2%B7+JavaScript+%C2%B7+PHP+%C2%B7+Python" alt="Typing animation"/></a>
 </p>
@@ -13,13 +11,6 @@
 <p align="center">
   <a href="https://discord.com/users/303231129693978626"><img src="https://statusbanner.com/banner/minimal-dark/303231129693978626.svg" width="520" alt="Discord status banner"/></a>
 </p>
-
-
-<!-- Fallback card (works with the Lanyard server). Replace the StatusBanner block above with this if needed:
-<p align="center">
-  <a href="https://discord.com/users/303231129693978626"><img src="https://lanyard.cnrad.dev/api/303231129693978626?theme=dark&bg=0B1020&borderRadius=12&idleMessage=Member%20since%2016%20Apr%202017" alt="Discord status"/></a>
-</p>
--->
 
 <h2 align="center">Skills</h2>
 
@@ -40,5 +31,3 @@
 <p align="center">
   <img src="https://ghchart.rshah.org/E8B84B/ArshiaRahnama" width="100%" alt="Contribution calendar"/>
 </p>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:E8B84B,100:0B1020&height=110&section=footer" width="100%" alt=""/>
