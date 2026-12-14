@@ -11,11 +11,11 @@
 </p>
 
 <p align="center">
-  <a href="https://discord.com/users/303231129693978626"><img src="https://discord-readme-badge.vercel.app/api?id=303231129693978626" alt="Discord status"/></a>
+  <img src="https://img.shields.io/badge/Discord%20Member%20Since-16%20Apr%202017-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord member since 16 Apr 2017"/>
 </p>
 
 <p align="center">
-  <img src="https://discord.c99.nl/widget/theme-1/819380067632152606.png" alt="Discord server widget"/>
+  <a href="https://discord.com/users/303231129693978626"><img src="https://discord.c99.nl/widget/theme-1/303231129693978626.png" alt="Discord status"/></a>
 </p>
 
 <h2 align="center">Skills</h2>
