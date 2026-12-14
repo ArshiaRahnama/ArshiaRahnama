@@ -11,7 +11,11 @@
 </p>
 
 <p align="center">
-  <a href="https://discord.com/users/303231129693978626"><img src="https://lanyard.cnrad.dev/api/303231129693978626?theme=dark&bg=0B1020&borderRadius=12" alt="Discord status"/></a>
+  <a href="https://discord.com/users/303231129693978626"><img src="https://discord-readme-badge.vercel.app/api?id=303231129693978626" alt="Discord status"/></a>
+</p>
+
+<p align="center">
+  <img src="https://discord.c99.nl/widget/theme-1/819380067632152606.png" alt="Discord server widget"/>
 </p>
 
 <h2 align="center">Skills</h2>
@@ -31,7 +35,7 @@
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ArshiaRahnama&bg_color=0B1020&color=94A3B8&line=E8B84B&point=F8FAFC&area=true&hide_border=true" width="100%" alt="Contribution graph"/>
+  <img src="https://ghchart.rshah.org/E8B84B/ArshiaRahnama" width="100%" alt="Contribution calendar"/>
 </p>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:E8B84B,100:0B1020&height=110&section=footer" width="100%" alt=""/>
