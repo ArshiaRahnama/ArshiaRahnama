@@ -1,10 +1,34 @@
 <div align="center">
 
-<a href="https://arshiahub.ir"><img src="assets/header.svg" width="100%" alt="Arshia Rahnama - Marketplace Builder, Web Developer"/></a>
+<a href="https://arshiahub.ir"><img src="assets/header.svg" width="100%" alt="Arshia Rahnama - Web Developer"/></a>
+
+<br/>
+
+**Self-taught web developer from Rasht, Iran.**<br/>
+I build real, shipped products end to end: chat apps, marketplaces, PWAs and learning tools.
+
+<br/>
+
+<a href="https://arshiahub.ir"><img src="https://img.shields.io/badge/Portfolio-arshiahub.ir-E8B84B?style=flat-square&labelColor=0B1020" alt="Portfolio"/></a>
+<a href="https://www.linkedin.com/in/YOUR-LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-Connect-E8B84B?style=flat-square&labelColor=0B1020" alt="LinkedIn"/></a>
+<a href="mailto:YOUR@EMAIL.COM"><img src="https://img.shields.io/badge/Email-Say%20hello-E8B84B?style=flat-square&labelColor=0B1020" alt="Email"/></a>
+<img src="https://img.shields.io/badge/Open%20to-Remote%20Junior%20Roles-22C55E?style=flat-square&labelColor=0B1020" alt="Open to remote junior web development roles"/>
+
+<br/><br/>
 
 <img src="assets/skills.svg" width="100%" alt="Tech stack: Lua, JavaScript, PHP, Python, MySQL, HTML, CSS, WordPress"/>
 
 </div>
+
+<br/>
+
+## About
+
+- B.Sc. Computer Engineering student (4th semester) at Islamic Azad University.
+- 17 projects shipped and live on [arshiahub.ir](https://arshiahub.ir), from real-time messaging to e-commerce.
+- Comfortable with HTML, CSS, JavaScript, PHP, Python and MySQL. Also scripting in Lua for FiveM/VMP.
+- Looking for a **remote junior / entry-level web development role** with an international team.
+- Working on: **Unique Market**, a FiveM and VMP script marketplace.
 
 <br/>
 
@@ -36,4 +60,19 @@
 
 <br/>
 
+## GitHub stats
+
+<div align="center">
+
+<img height="150" src="https://github-readme-stats.vercel.app/api?username=ArshiaRahnama&show_icons=true&hide_border=true&bg_color=0B1020&title_color=E8B84B&text_color=94A3B8&icon_color=E8B84B" alt="GitHub stats"/>
+<img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ArshiaRahnama&layout=compact&hide_border=true&bg_color=0B1020&title_color=E8B84B&text_color=94A3B8" alt="Most used languages"/>
+
+</div>
+
+<br/>
+
+<div align="center">
+
 <a href="https://arshiahub.ir"><img src="assets/footer.svg" width="100%" alt="Have a project in mind? Visit arshiahub.ir"/></a>
+
+</div>
