@@ -1,7 +1,7 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1020,100:E8B84B&height=200&section=header&text=Arshia%20Rahnama&fontSize=48&fontColor=F8FAFC&fontAlignY=38&desc=Web%20Developer&descSize=18&descAlignY=58&animation=fadeIn" width="100%" alt="Arshia Rahnama - Web Developer"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1020,100:E8B84B&height=200&section=header&text=Arshia%20Rahnama&fontSize=48&fontColor=F8FAFC&fontAlignY=38&desc=Developer&descSize=18&descAlignY=58&animation=fadeIn" width="100%" alt="Arshia Rahnama - Developer"/>
 
 <p align="center">
-  <a href="https://arshiahub.ir"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=3000&pause=1000&color=E8B84B&center=true&vCenter=true&width=520&height=40&lines=Web+Developer;Coder+%26+Programmer;Lua+%C2%B7+JavaScript+%C2%B7+PHP+%C2%B7+Python" alt="Typing animation"/></a>
+  <a href="https://arshiahub.ir"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=3000&pause=1000&color=E8B84B&center=true&vCenter=true&width=520&height=40&lines=Developer;Coder+%26+Programmer;Lua+%C2%B7+JavaScript+%C2%B7+PHP+%C2%B7+Python" alt="Typing animation"/></a>
 </p>
 
 <h2 align="center">Socials</h2>
@@ -11,12 +11,14 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Discord%20Member%20Since-16%20Apr%202017-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord member since 16 Apr 2017"/>
+  <a href="https://discord.com/users/303231129693978626"><img src="https://lanyard.cnrad.dev/api/303231129693978626?theme=dark&bg=0B1020&borderRadius=12&idleMessage=Member%20since%2016%20Apr%202017" alt="Discord status"/></a>
 </p>
 
+<!-- Live status card (enable after joining the StatusBanner server, see statusbanner.com):
 <p align="center">
   <a href="https://discord.com/users/303231129693978626"><img src="https://discord.c99.nl/widget/theme-1/303231129693978626.png" alt="Discord status"/></a>
 </p>
+-->
 
 <h2 align="center">Skills</h2>
 
