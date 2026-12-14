@@ -1,4 +1,4 @@
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/4f8c52dd-c367-431e-aef6-ed56d7128f88" /><img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1020,100:E8B84B&height=200&section=header&text=Arshia%20Rahnama&fontSize=48&fontColor=F8FAFC&fontAlignY=38&desc=Web%20Developer&descSize=18&descAlignY=58&animation=fadeIn" width="100%" alt="Arshia Rahnama - Web Developer"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1020,100:E8B84B&height=200&section=header&text=Arshia%20Rahnama&fontSize=48&fontColor=F8FAFC&fontAlignY=38&desc=Web%20Developer&descSize=18&descAlignY=58&animation=fadeIn" width="100%" alt="Arshia Rahnama - Web Developer"/>
 
 <p align="center">
   <a href="https://arshiahub.ir"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=3000&pause=1000&color=E8B84B&center=true&vCenter=true&width=520&height=40&lines=Web+Developer;Coder+%26+Programmer;Lua+%C2%B7+JavaScript+%C2%B7+PHP+%C2%B7+Python" alt="Typing animation"/></a>
