@@ -7,16 +7,20 @@
 <h2 align="center">Socials</h2>
 
 <p align="center">
-  <a href="https://discord.com/users/303231129693978626"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord"/></a> <a href="https://arshiahub.ir"><img src="https://img.shields.io/badge/Portfolio-E8B84B?style=for-the-badge&logo=googlechrome&logoColor=0B1020" alt="Portfolio"/></a> <a href="https://github.com/ArshiaRahnama"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
+  <a href="https://discord.com/users/303231129693978626"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord"/></a> <a href="https://arshiahub.ir"><img src="https://img.shields.io/badge/Website-E8B84B?style=for-the-badge&logo=googlechrome&logoColor=0B1020" alt="Website"/></a> <a href="https://github.com/ArshiaRahnama"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
 </p>
 
+<p align="center">
+  <a href="https://discord.com/users/303231129693978626"><img src="https://statusbanner.com/banner/minimal-dark/303231129693978626.svg" width="520" alt="Discord status banner"/></a>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Discord%20Member%20Since-16%20Apr%202017-5865F2?style=flat-square&logo=discord&logoColor=white" alt="Discord member since 16 Apr 2017"/>
+</p>
+
+<!-- Fallback card (works with the Lanyard server). Replace the StatusBanner block above with this if needed:
 <p align="center">
   <a href="https://discord.com/users/303231129693978626"><img src="https://lanyard.cnrad.dev/api/303231129693978626?theme=dark&bg=0B1020&borderRadius=12&idleMessage=Member%20since%2016%20Apr%202017" alt="Discord status"/></a>
-</p>
-
-<!-- Live status card (enable after joining the StatusBanner server, see statusbanner.com):
-<p align="center">
-  <a href="https://discord.com/users/303231129693978626"><img src="https://discord.c99.nl/widget/theme-1/303231129693978626.png" alt="Discord status"/></a>
 </p>
 -->
 
