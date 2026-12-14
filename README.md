@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <a href="https://discord.com/users/YOUR_DISCORD_ID"><img src="https://lanyard.cnrad.dev/api/YOUR_DISCORD_ID?theme=dark&bg=0B1020&borderRadius=12" alt="Discord status"/></a>
+  <a href="https://discord.com/users/303231129693978626"><img src="https://lanyard.cnrad.dev/api/YOUR_DISCORD_ID?theme=dark&bg=0B1020&borderRadius=12" alt="Discord status"/></a>
 </p>
 
 <h2 align="center">Skills</h2>
